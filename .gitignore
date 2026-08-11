@@ -1,0 +1,16 @@
+# Swift Package Manager build products and local metadata
+.build/
+.swiftpm/
+Package.resolved
+
+# Generated distributable app bundle
+dist/
+
+# Xcode per-user state and derived outputs
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xcscmblueprint
+
+# macOS Finder metadata
+.DS_Store
